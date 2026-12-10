@@ -24,6 +24,7 @@
 <ul>
   <li><a href="https://vaze.darseen.dev/">Vaze</a>: Self-hosted file storage and hosting service.</li>
   <li><a href="https://pgbr.darseen.dev/">PGBR</a>: Postgres backup & restore service w/ automated backups.</li>
+  <li><a href="https://github.com/velrod-dev/velrod">Velrod</a>: Self-hosted platform for creating and managing Kubernetes clusters on your own servers.</li>
 </ul>
 
 <h4>Mobile Apps & Games</h4>
