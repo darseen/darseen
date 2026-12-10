@@ -22,9 +22,9 @@
 
 <h4>Docker Images</h4>
 <ul>
+  <li><a href="https://github.com/velrod-dev/velrod">Velrod</a>: Self-hosted platform for creating and managing Kubernetes clusters on your own servers.</li>
   <li><a href="https://vaze.darseen.dev/">Vaze</a>: Self-hosted file storage and hosting service.</li>
   <li><a href="https://pgbr.darseen.dev/">PGBR</a>: Postgres backup & restore service w/ automated backups.</li>
-  <li><a href="https://github.com/velrod-dev/velrod">Velrod</a>: Self-hosted platform for creating and managing Kubernetes clusters on your own servers.</li>
 </ul>
 
 <h4>Mobile Apps & Games</h4>
@@ -39,7 +39,7 @@
 <hr/>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,cpp,nodejs,react,graphql,nextjs,nestjs,express,tailwind,postgres,mongodb,docker,kubernetes,aws,nginx,git,arch&perline=9" alt="My Skills" />
+    <img src="https://skillicons.dev/icons?i=ts,js,go,cpp,nodejs,react,graphql,nextjs,nestjs,express,tailwind,postgres,mongodb,docker,kubernetes,aws,nginx,git,arch&perline=10" alt="My Skills" />
   </a>
 </p>
 
