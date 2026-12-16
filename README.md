@@ -14,17 +14,17 @@
 <h3 align="left">Production-Ready Apps & Services</h3>
 <hr/>
 
-<h4>NPM Packages</h4>
-<ul>
-  <li><a href="https://www.npmjs.com/package/amadeus-ts">amadeus-ts</a>: Node library for the Amadeus travel APIs written in TypeScript.</li>
-  <li><a href="https://www.npmjs.com/package/@darseen/vaze">@darseen/vaze</a>: The official JavaScript/TypeScript SDK for Vaze.</li>
-</ul>
-
 <h4>Docker Images</h4>
 <ul>
   <li><a href="https://github.com/velrod-dev/velrod">Velrod</a>: Self-hosted platform for creating and managing Kubernetes clusters on your own servers.</li>
   <li><a href="https://vaze.darseen.dev/">Vaze</a>: Self-hosted file storage and hosting service.</li>
   <li><a href="https://pgbr.darseen.dev/">PGBR</a>: Postgres backup & restore service w/ automated backups.</li>
+</ul>
+
+<h4>NPM Packages</h4>
+<ul>
+  <li><a href="https://www.npmjs.com/package/amadeus-ts">amadeus-ts</a>: Node library for the Amadeus travel APIs written in TypeScript.</li>
+  <li><a href="https://www.npmjs.com/package/@darseen/vaze">@darseen/vaze</a>: The official JavaScript/TypeScript SDK for Vaze.</li>
 </ul>
 
 <h4>Mobile Apps & Games</h4>
